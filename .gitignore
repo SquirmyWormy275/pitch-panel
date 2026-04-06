@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code artifacts
+.claude/
+
+# User's private config (if they want to keep their config out of version control)
+# Uncomment these if you fork the repo for personal use:
+# config/your_startup.md
+# config/competitors.md
+# config/objections.md
+# config/score_history.md
